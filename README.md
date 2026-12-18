@@ -2,16 +2,23 @@
 
 A Claude Code workflow that takes raw talking-head footage and screenshots and turns them into a **finished, editable CapCut project** plus ready-to-post captions for Instagram, LinkedIn and X.
 
-I built it to edit my own series as a content creator ([@dhillon.diary](https://instagram.com/dhillon.diary)):
+I built it to edit my own series as a content creator ([@dhillon.diary](https://instagram.com/dhillon.diary)). One editing process, two very different looks:
 
-- **ClaudeMas**: daily ~30 s Claude tips, 9:16 vertical
-- **How I'm using Grok Bot as a Marketer & Creator**: 16:9 split-panel explainers
+### ClaudeMas: daily ~30 s Claude tips, 9:16 vertical
+
+Title + hook line on top, word-by-word captions, and screenshots placed between my chin and the captions so they never cover my face.
 
 <p align="center">
   <img src="docs/demo.gif" width="240" alt="ClaudeMas Day 1, edited with this workflow">
 </p>
 
 ![Frames from ClaudeMas Day 1: title + hook, burned-in captions, screenshots placed below the face](docs/claudemas-day1-frames.png)
+
+### How I'm using Grok Bot as a Marketer & Creator: 16:9 split panel
+
+Me on the left, a white panel on the right with the bot's avatar, iPhone-framed screenshots timed to each beat, and captions underneath.
+
+![Frames from Grok Bot Parts 2 and 3: series title card, bot notification, chat screenshot and bot profile in the side panel](docs/grokbot-frames.png)
 
 ## What it does
 
