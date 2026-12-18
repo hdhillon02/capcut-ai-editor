@@ -1,0 +1,195 @@
+{
+ "style": "grokbot-split-panel",
+ "project_name": "grokbot ep 3",
+ "part_label": "Part 3",
+ "panel": [
+  {
+   "start": 0.0,
+   "end": 5.4,
+   "image": "/Users/harneetdhillon/Desktop/screenshots/framed/ep3 - another event we hosted.jpg",
+   "framed": false,
+   "clip": [
+    0.28,
+    0.765,
+    -0.05
+   ]
+  },
+  {
+   "start": 5.4,
+   "end": 10.9,
+   "image": "/Users/harneetdhillon/Desktop/screenshots/framed/ep3 - bot.jpg",
+   "framed": false,
+   "clip": [
+    0.224,
+    0.765,
+    0.0
+   ]
+  },
+  {
+   "start": 10.9,
+   "end": 13.4,
+   "image": "/Users/harneetdhillon/Desktop/screenshots/framed/ep3 - claude workshop we hosted part 1.jpg",
+   "framed": false,
+   "clip": [
+    0.229,
+    0.765,
+    -0.05
+   ]
+  },
+  {
+   "start": 13.4,
+   "end": 14.8,
+   "image": "/Users/harneetdhillon/Desktop/screenshots/framed/ep3 - claude workshop we hosted part 2_iphone.png"
+  },
+  {
+   "start": 14.8,
+   "end": 16.7,
+   "image": "/Users/harneetdhillon/Desktop/screenshots/framed/ep3 - makeup-personal branding workshop we hosted part 1.jpg",
+   "framed": false,
+   "clip": [
+    0.323,
+    0.765,
+    -0.05
+   ]
+  },
+  {
+   "start": 16.7,
+   "end": 17.63,
+   "image": "/Users/harneetdhillon/Desktop/screenshots/framed/ep3 - another event we hosted part 2.jpg",
+   "framed": false,
+   "clip": [
+    0.335,
+    0.765,
+    -0.05
+   ]
+  },
+  {
+   "start": 17.63,
+   "end": 22.63,
+   "image": "/Users/harneetdhillon/Desktop/screenshots/framed/ep3 - makeup-personal branding workshop we hosted part 3.jpg",
+   "framed": false,
+   "clip": [
+    0.297,
+    0.765,
+    -0.05
+   ]
+  },
+  {
+   "start": 22.63,
+   "end": 29.1,
+   "image": "/Users/harneetdhillon/Desktop/screenshots/framed/ep3 - bot template_iphone.png"
+  },
+  {
+   "start": 29.1,
+   "end": 37.43,
+   "image": "/Users/harneetdhillon/Desktop/screenshots/framed/ep3 - prompting it_iphone.png"
+  },
+  {
+   "start": 37.43,
+   "end": 50.13,
+   "image": "/Users/harneetdhillon/Desktop/screenshots/framed/ep3 - venues it found_iphone.png"
+  },
+  {
+   "start": 50.13,
+   "end": 60.2,
+   "image": "/Users/harneetdhillon/Desktop/screenshots/framed/ep3 - bot template_iphone.png"
+  },
+  {
+   "start": 65.13,
+   "end": 69.33,
+   "image": "/Users/harneetdhillon/Desktop/screenshots/framed/ep3 - bot template_iphone.png"
+  }
+ ],
+ "top_icons": {
+  "start": 5.4,
+  "end": 60.2,
+  "right": "/Users/harneetdhillon/Desktop/screenshots/framed/ep3 - venue hunter avatar.png",
+  "right_clip": [
+   0.12,
+   0.755,
+   0.765
+  ]
+ },
+ "sfx": [
+  [
+   0.0,
+   "magic"
+  ],
+  [
+   5.4,
+   "woosh"
+  ],
+  [
+   10.9,
+   "woosh"
+  ],
+  [
+   22.63,
+   "woosh"
+  ],
+  [
+   29.1,
+   "woosh"
+  ],
+  [
+   37.43,
+   "woosh"
+  ],
+  [
+   50.13,
+   "click"
+  ],
+  [
+   69.33,
+   "sparkle"
+  ],
+  [
+   71.0333,
+   "woosh"
+  ]
+ ],
+ "overlay": [
+  {
+   "start": 69.33,
+   "end": 71.0333,
+   "image": "/Users/harneetdhillon/Desktop/screenshots/framed/ep3 - venue hunter avatar.png",
+   "clip": [
+    0.3,
+    0.765,
+    0.22
+   ]
+  },
+  {
+   "start": 71.0333,
+   "end": "end",
+   "image": "/Users/harneetdhillon/Desktop/screenshots/framed/grokbot - all the bots_iphone.png",
+   "clip": [
+    0.47,
+    0.765,
+    -0.12
+   ]
+  }
+ ],
+ "big_text": [
+  {
+   "start": 69.33,
+   "end": 71.0333,
+   "text": "Comment \"venue\"",
+   "clip": [
+    0.6,
+    0.765,
+    -0.36
+   ]
+  },
+  {
+   "start": 71.0333,
+   "end": "end",
+   "text": "Follow for Part 4",
+   "clip": [
+    0.58,
+    0.765,
+    0.7
+   ]
+  }
+ ]
+}

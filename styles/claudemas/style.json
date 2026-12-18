@@ -1,0 +1,34 @@
+{
+  "name": "claudemas",
+  "series": "ClaudeMas (daily Claude tips, Dec 2026)",
+  "reference_episode": "claudemas day 1",
+  "canvas": [1080, 1920],
+  "fps": 30,
+  "template_draft": "template_draft_info.json",
+  "template_timeline_id": "AE94C458-3A24-4CCA-BDDB-A31A735831FA",
+  "_roles_note": "Each role = which segment in template_draft_info.json to clone (keeps CapCut fonts, text templates, animations). clip = [scale, x, y]; canvas is 1080x1920 (9:16), -1..1 spans the canvas, +y is up.",
+  "roles": {
+    "main_video":   {"track": 0, "seg": 0, "_note": "full-frame vertical footage, scale 1"},
+    "caption":      {"track": 3, "seg": 0, "clip": [0.549, 0.0, -0.56], "_note": "white system font, thin black stroke, 1-4 words, lower-middle"},
+    "hook_text":    {"track": 4, "seg": 0, "clip": [0.471, 0.0, 0.634], "_note": "white hook line under the title, e.g. 'how i clear storage quickly!'"},
+    "series_title": {"track": 5, "seg": 0, "_note": "CapCut 'Christmas EN Simple Title' template; text = 'ClaudeMas Day N'"},
+    "label":        {"track": 4, "seg": 1, "_note": "CapCut 'EN Father' template, used for BEFORE / AFTER labels next to screenshots"},
+    "image":        {"track": 2, "seg": 1, "clip": [0.6, 0.0, -0.3], "_note": "screenshot popping up in the lower-middle (has the pop-in animation)"},
+    "image_top":    {"track": 1, "seg": 0, "clip": [0.64, 0.0, -0.17], "_note": "upper image when two are stacked (e.g. BEFORE above AFTER)"},
+    "sfx": {
+      "magic":     {"track": 6, "seg": 0},
+      "click":     {"track": 6, "seg": 1},
+      "ui_prompt": {"track": 6, "seg": 2},
+      "swish":     {"track": 6, "seg": 3},
+      "woosh":     {"track": 6, "seg": 4}
+    }
+  },
+  "rules": {
+    "format": "9:16 vertical, ~30 s, full-frame talking head, tight jump cuts.",
+    "open": "0:00 to the first screenshot: 'ClaudeMas Day N' title on top + the hook line under it; 'magic' sfx at 0.",
+    "screenshots": "HARNEET'S RULE (all videos): never cover her face. Each screenshot sits between her chin (y about -0.03) and the top of the captions (y about -0.48): top edge at the chin, bottom edge above the captions, so max height ~0.45 of the half-canvas (~430 px). Keep them small (about 45-70% of the width; crop to the part that matters if needed) and short: on screen ~2-3 s from the beat it illustrates, not the whole line. Swap with a 'swish'/'woosh'; 'ui_prompt' when the prompt appears; 'click' on small UI moments.",
+    "before_after": "Stack BEFORE (image_top) above AFTER (image) inside the chin-to-captions band (e.g. y -0.13 and -0.36 at ~48% width, x -0.15), BEFORE / AFTER labels to the right (x ~0.6) at each image's y. Give the two files clearly different names and content (CapCut once relinked a near-identical AFTER file to the BEFORE one).",
+    "captions": "Every word on screen, 1-4 words per chunk, white with black stroke; stay on during screenshots.",
+    "cta": "Ends with 'comment \"Claude\" and I can send you the instructions' + 'follow for part N+1' (no overlay needed)."
+  }
+}

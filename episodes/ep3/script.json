@@ -1,0 +1,22 @@
+{
+ "0": "If you've hosted an event before, you know one of the most annoying things is finding the venue and doing all the outreach communication",
+ "1": "So I made something that would help fix that",
+ "2": "This is part 3 of my series on how I'm using Grok Bot as a marketer and a creator",
+ "3": "I've co-hosted a couple events in San Francisco. We did a Claude workshop,",
+ "4": "personal branding and makeup workshop,",
+ "5": "and a couple others",
+ "6": "And every event was so fun, but finding the venue took so much effort and lots of communication",
+ "7": "So meet Venue Hunter. I brain dump my idea of what I want the event to be, maybe the space, the number of people, the price range",
+ "8": "So for example, let's say I want to host a workshop for 50 people in San Francisco and I will need chairs and projectors",
+ "9": "It'll ask me some follow-up questions such as budget, etc.",
+ "10": "And then it goes and searches where people have hosted in the past through Luma,",
+ "11": "Google Maps, Peerspace,",
+ "12": "and any other startups or VCs that often host events at their office",
+ "13": "And for each venue it finds the booking email and also an X account if I can personally DM someone",
+ "14": "Then it drafts the event outreach for me using my event details and who I am",
+ "15": "And I also have it track every venue that we've outreached to, as well as automatically sending follow-ups if I haven't heard in a day or two",
+ "16": "So venue hunting for events went from hours of conversations to just one message to my Grok Bot",
+ "17": "So I made this template for anyone who hosts events, whether you're a marketer or a community lead",
+ "18": "Comment \"venue\" and I'll send it to you",
+ "19": "And make sure to follow for part 4 of how I'm using Grok Bot as a marketer and creator"
+}

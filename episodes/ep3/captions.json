@@ -1,0 +1,497 @@
+[
+ [
+  0.0,
+  0.6333,
+  "If you've hosted"
+ ],
+ [
+  0.6333,
+  1.4333,
+  "an event before"
+ ],
+ [
+  1.4333,
+  2.0333,
+  "you know one of"
+ ],
+ [
+  2.0333,
+  2.6667,
+  "the most annoying"
+ ],
+ [
+  2.6667,
+  3.3,
+  "things is finding"
+ ],
+ [
+  3.3,
+  3.9333,
+  "the venue and doing"
+ ],
+ [
+  3.9333,
+  4.6667,
+  "all the outreach"
+ ],
+ [
+  4.6667,
+  5.4,
+  "communication"
+ ],
+ [
+  5.4,
+  6.1667,
+  "So I made something"
+ ],
+ [
+  6.1667,
+  6.7,
+  "that would help"
+ ],
+ [
+  6.7,
+  7.0667,
+  "fix that"
+ ],
+ [
+  7.0667,
+  7.7333,
+  "This is part 3"
+ ],
+ [
+  7.7333,
+  8.4667,
+  "of my series on"
+ ],
+ [
+  8.4667,
+  9.2667,
+  "how I'm using Grok"
+ ],
+ [
+  9.2667,
+  10.2333,
+  "Bot as a marketer"
+ ],
+ [
+  10.2333,
+  10.9,
+  "and a creator"
+ ],
+ [
+  10.9,
+  11.9,
+  "I've co-hosted a"
+ ],
+ [
+  11.9,
+  12.6667,
+  "couple events in"
+ ],
+ [
+  12.6667,
+  13.4,
+  "San Francisco"
+ ],
+ [
+  13.4,
+  14.2667,
+  "We did a Claude"
+ ],
+ [
+  14.2667,
+  14.8,
+  "workshop"
+ ],
+ [
+  14.8,
+  15.6667,
+  "personal branding"
+ ],
+ [
+  15.6667,
+  16.7,
+  "and makeup workshop"
+ ],
+ [
+  16.7,
+  17.6333,
+  "and a couple others"
+ ],
+ [
+  17.6333,
+  18.6667,
+  "And every event"
+ ],
+ [
+  18.6667,
+  19.2,
+  "was so fun"
+ ],
+ [
+  19.2,
+  19.8667,
+  "but finding the"
+ ],
+ [
+  19.8667,
+  20.6667,
+  "venue took so much"
+ ],
+ [
+  20.6667,
+  21.5,
+  "effort and lots"
+ ],
+ [
+  21.5,
+  22.6333,
+  "of communication"
+ ],
+ [
+  22.6333,
+  23.6333,
+  "So meet Venue Hunter"
+ ],
+ [
+  23.6333,
+  24.5,
+  "I brain dump my"
+ ],
+ [
+  24.5,
+  25.4333,
+  "idea of what I"
+ ],
+ [
+  25.4333,
+  26.4,
+  "want the event to"
+ ],
+ [
+  26.4,
+  26.6,
+  "be"
+ ],
+ [
+  26.6,
+  27.2667,
+  "maybe the space"
+ ],
+ [
+  27.2667,
+  28.4333,
+  "the number of people"
+ ],
+ [
+  28.4333,
+  29.1,
+  "the price range"
+ ],
+ [
+  29.1,
+  29.8,
+  "So for example"
+ ],
+ [
+  29.8,
+  30.5,
+  "let's say I want"
+ ],
+ [
+  30.5,
+  31.4,
+  "to host a workshop"
+ ],
+ [
+  31.4,
+  32.2333,
+  "for 50 people in"
+ ],
+ [
+  32.2333,
+  33.0333,
+  "San Francisco and"
+ ],
+ [
+  33.0333,
+  33.8,
+  "I will need chairs"
+ ],
+ [
+  33.8,
+  34.5333,
+  "and projectors"
+ ],
+ [
+  34.5333,
+  35.4,
+  "It'll ask me some"
+ ],
+ [
+  35.4,
+  36.3,
+  "follow-up questions"
+ ],
+ [
+  36.3,
+  37.2333,
+  "such as budget"
+ ],
+ [
+  37.2333,
+  37.4333,
+  "etc"
+ ],
+ [
+  37.4333,
+  38.2667,
+  "And then it goes"
+ ],
+ [
+  38.2667,
+  39.0,
+  "and searches where"
+ ],
+ [
+  39.0,
+  39.7,
+  "people have hosted"
+ ],
+ [
+  39.7,
+  40.5333,
+  "in the past through"
+ ],
+ [
+  40.5333,
+  40.8667,
+  "Luma"
+ ],
+ [
+  40.8667,
+  41.6,
+  "Google Maps"
+ ],
+ [
+  41.6,
+  42.3,
+  "Peerspace"
+ ],
+ [
+  42.3,
+  43.4,
+  "and any other startups"
+ ],
+ [
+  43.4,
+  44.2333,
+  "or VCs that often"
+ ],
+ [
+  44.2333,
+  45.0667,
+  "host events at their"
+ ],
+ [
+  45.0667,
+  45.4667,
+  "office"
+ ],
+ [
+  45.4667,
+  46.2,
+  "And for each venue"
+ ],
+ [
+  46.2,
+  47.0,
+  "it finds the booking"
+ ],
+ [
+  47.0,
+  47.9333,
+  "email and also an"
+ ],
+ [
+  47.9333,
+  48.8,
+  "X account if I"
+ ],
+ [
+  48.8,
+  49.8333,
+  "can personally DM"
+ ],
+ [
+  49.8333,
+  50.1333,
+  "someone"
+ ],
+ [
+  50.1333,
+  50.9,
+  "Then it drafts the"
+ ],
+ [
+  50.9,
+  51.7,
+  "event outreach for"
+ ],
+ [
+  51.7,
+  52.7,
+  "me using my event"
+ ],
+ [
+  52.7,
+  53.3333,
+  "details and who"
+ ],
+ [
+  53.3333,
+  53.7667,
+  "I am"
+ ],
+ [
+  53.7667,
+  54.5667,
+  "And I also have"
+ ],
+ [
+  54.5667,
+  55.4667,
+  "it track every venue"
+ ],
+ [
+  55.4667,
+  56.2333,
+  "that we've outreached"
+ ],
+ [
+  56.2333,
+  56.4,
+  "to"
+ ],
+ [
+  56.4,
+  57.7333,
+  "as well as automatically"
+ ],
+ [
+  57.7333,
+  58.5,
+  "sending follow-ups"
+ ],
+ [
+  58.5,
+  59.3,
+  "if I haven't heard"
+ ],
+ [
+  59.3,
+  59.9667,
+  "in a day or"
+ ],
+ [
+  59.9667,
+  60.2,
+  "two"
+ ],
+ [
+  60.2,
+  61.0,
+  "So venue hunting"
+ ],
+ [
+  61.0,
+  61.7667,
+  "for events went"
+ ],
+ [
+  61.7667,
+  63.1333,
+  "from hours of conversations"
+ ],
+ [
+  63.1333,
+  64.1333,
+  "to just one message"
+ ],
+ [
+  64.1333,
+  65.1333,
+  "to my Grok Bot"
+ ],
+ [
+  65.1333,
+  65.8667,
+  "So I made this"
+ ],
+ [
+  65.8667,
+  66.5667,
+  "template for anyone"
+ ],
+ [
+  66.5667,
+  67.1667,
+  "who hosts events"
+ ],
+ [
+  67.1667,
+  67.8,
+  "whether you're a"
+ ],
+ [
+  67.8,
+  69.0667,
+  "marketer or a community"
+ ],
+ [
+  69.0667,
+  69.3333,
+  "lead"
+ ],
+ [
+  69.3333,
+  69.8667,
+  "Comment \"venue\""
+ ],
+ [
+  69.8667,
+  70.6667,
+  "and I'll send it"
+ ],
+ [
+  70.6667,
+  71.0333,
+  "to you"
+ ],
+ [
+  71.0333,
+  71.6667,
+  "And make sure to"
+ ],
+ [
+  71.6667,
+  72.2,
+  "follow for part"
+ ],
+ [
+  72.2,
+  72.7667,
+  "4 of how I'm"
+ ],
+ [
+  72.7667,
+  73.5,
+  "using Grok Bot as"
+ ],
+ [
+  73.5,
+  74.5667,
+  "a marketer and creator"
+ ]
+]

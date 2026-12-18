@@ -1,0 +1,100 @@
+{
+ "style": "claudemas",
+ "project_name": "claudemas day 3",
+ "images": [
+  {
+   "role": "image",
+   "start": 11.667,
+   "end": 14.4,
+   "image": "/sessions/rcw-014xnufqp9asjlqdnt5h2ztj/mnt/grokbot-video-editor/episodes/claudemas-day3/framed/claudemas epi 3 - jobs found.png",
+   "width_frac": 0.39,
+   "y": -0.29,
+   "layer": 0
+  },
+  {
+   "role": "image",
+   "start": 16.6,
+   "end": 19.3,
+   "image": "/sessions/rcw-014xnufqp9asjlqdnt5h2ztj/mnt/grokbot-video-editor/episodes/claudemas-day3/framed/claudemas epi 3 - interview prep questions.png",
+   "width_frac": 0.62,
+   "y": -0.235,
+   "layer": 0
+  },
+  {
+   "role": "image",
+   "start": 20.667,
+   "end": 23.2,
+   "image": "/sessions/rcw-014xnufqp9asjlqdnt5h2ztj/mnt/grokbot-video-editor/episodes/claudemas-day3/framed/claudemas epi 3 - follow up drafts blurred.png",
+   "width_frac": 0.48,
+   "y": -0.28,
+   "layer": 0
+  },
+  {
+   "role": "image",
+   "start": 24.5,
+   "end": 27.2,
+   "image": "/sessions/rcw-014xnufqp9asjlqdnt5h2ztj/mnt/grokbot-video-editor/episodes/claudemas-day3/framed/claudemas epi 3 - custom resume.png",
+   "width_frac": 0.66,
+   "y": -0.23,
+   "layer": 0
+  }
+ ],
+ "texts": [
+  {
+   "role": "hook_text",
+   "start": 0.1,
+   "end": 11.667,
+   "text": "how to job search the lazy way!",
+   "clip": [
+    0.42,
+    0.0,
+    0.6
+   ]
+  },
+  {
+   "role": "series_title",
+   "start": 0.0,
+   "end": 11.667,
+   "text": "ClaudeMas Day 3"
+  },
+  {
+   "role": "label",
+   "start": 11.9,
+   "end": 14.4,
+   "text": "EXAMPLE",
+   "clip": [
+    0.3,
+    0.63,
+    -0.12
+   ],
+   "layer": 0
+  }
+ ],
+ "sfx": [
+  [
+   0.0,
+   "magic"
+  ],
+  [
+   2.333,
+   "click"
+  ],
+  [
+   11.667,
+   "ui_prompt"
+  ],
+  [
+   16.6,
+   "swish"
+  ],
+  [
+   20.667,
+   "woosh"
+  ],
+  [
+   24.5,
+   "swish"
+  ]
+ ],
+ "_note": "Day 3 cut_v2. Screenshots chin-to-captions, ~2.5 s each (her rule)."
+}

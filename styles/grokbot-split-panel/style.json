@@ -1,0 +1,36 @@
+{
+  "name": "grokbot-split-panel",
+  "series": "How I'm using Grok Bot as a Marketer & Creator",
+  "reference_episode": "grokbot ep 2",
+  "canvas": [1920, 1080],
+  "fps": 30,
+  "template_draft": "template_draft_info.json",
+  "template_timeline_id": "FF34CB70-80E8-4090-95A4-F8013FD764A1",
+  "_roles_note": "Each role = which segment in template_draft_info.json to clone (keeps fonts, animations, colors). clip = [scale, x, y] in CapCut units: image is fit inside the 1920x1080 canvas, multiplied by scale, centered at x,y where -1..1 spans the canvas and +y is up.",
+  "roles": {
+    "main_video":   {"track": 0, "seg": 0},
+    "white_panel":  [{"track": 1, "seg": 0}, {"track": 2, "seg": 0}],
+    "caption":      {"track": 3, "seg": 0, "clip": [0.399, 0.767, -0.844]},
+    "panel_image":  {"track": 4, "seg": 1, "clip": [0.615, 0.765, -0.09], "_note": "framed phone screenshot (1700x3248 png)"},
+    "panel_raw":    {"track": 4, "seg": 0, "_note": "unframed image in the phone slot; set clip per image so it fits the panel (panel is x 1449-1920 px)"},
+    "top_left":     {"track": 5, "seg": 0, "clip": [0.115, 0.645, 0.765], "_note": "character the bot is named after"},
+    "top_right":    {"track": 6, "seg": 0, "clip": [0.12, 0.83, 0.765],  "_note": "bot avatar"},
+    "title":        {"track": 7, "seg": 0, "text": "How I'm using Grok Bot\nas a Marketer & Creator", "start": 0.0, "end": 6.5},
+    "part":         {"track": 8, "seg": 0, "start": 0.5, "end": 7.0},
+    "big_text":     {"track": 11, "seg": 0, "_note": "black italic text on the panel, used for the end call to action"},
+    "sfx": {
+      "magic":   {"track": 9, "seg": 0},
+      "woosh":   {"track": 9, "seg": 1},
+      "click":   {"track": 9, "seg": 5},
+      "sparkle": {"track": 12, "seg": 0}
+    }
+  },
+  "rules": {
+    "panel_changes_on_beats": "Swap the panel image whenever the topic changes so it always matches what she is saying (every 3-6 s).",
+    "top_icons": "Show the character + bot avatar from the first bot screenshot until the payoff.",
+    "payoff_blank": "Panel goes blank (captions only) for the payoff so focus is on her.",
+    "cta": "On 'Comment X': bot avatar big + 'Comment \"X\"'. On 'follow for part N': bot list teaser + 'Follow for Part N'.",
+    "captions": "1-4 words per chunk, no trailing punctuation, change roughly every 0.5-1 s.",
+    "sfx": "magic at 0, woosh on the first few panel changes, click when the bot completes an action, sparkle on the CTA."
+  }
+}

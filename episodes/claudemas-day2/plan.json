@@ -1,0 +1,136 @@
+{
+ "style": "claudemas",
+ "project_name": "claudemas day 2",
+ "images": [
+  {
+   "role": "image_top",
+   "start": 8.2,
+   "end": 10.933,
+   "image": "/sessions/rcw-014xnufqp9asjlqdnt5h2ztj/mnt/grokbot-video-editor/episodes/claudemas-day2/framed/gmail BEFORE inbox 600.png",
+   "width_frac": 0.48,
+   "x": -0.15,
+   "y": -0.13,
+   "layer": 1
+  },
+  {
+   "role": "image",
+   "start": 8.2,
+   "end": 10.933,
+   "image": "/sessions/rcw-014xnufqp9asjlqdnt5h2ztj/mnt/grokbot-video-editor/episodes/claudemas-day2/framed/gmail AFTER inbox 1.png",
+   "width_frac": 0.48,
+   "x": -0.15,
+   "y": -0.36,
+   "layer": 0
+  },
+  {
+   "role": "image",
+   "start": 10.933,
+   "end": 13.6,
+   "image": "/sessions/rcw-014xnufqp9asjlqdnt5h2ztj/mnt/claudemas/epi 2/screenshots - epi 2 /claudemas epi 2 -  newsletters to unsubscribe from.png",
+   "width_frac": 0.7,
+   "y": -0.2,
+   "layer": 0
+  },
+  {
+   "role": "image",
+   "start": 18.8,
+   "end": 20.167,
+   "image": "/sessions/rcw-014xnufqp9asjlqdnt5h2ztj/mnt/grokbot-video-editor/episodes/claudemas-day2/framed/gmail AFTER inbox 1.png",
+   "width_frac": 0.48,
+   "y": -0.22,
+   "layer": 0
+  },
+  {
+   "role": "image",
+   "start": 20.167,
+   "end": 22.8,
+   "image": "/sessions/rcw-014xnufqp9asjlqdnt5h2ztj/mnt/claudemas/epi 2/screenshots - epi 2 /claudemas epi 2 -  first prompt.png",
+   "width_frac": 0.7,
+   "y": -0.22,
+   "layer": 0
+  },
+  {
+   "role": "image",
+   "start": 23.8,
+   "end": 26.4,
+   "image": "/sessions/rcw-014xnufqp9asjlqdnt5h2ztj/mnt/grokbot-video-editor/episodes/claudemas-day2/framed/flagged emails blurred.png",
+   "width_frac": 0.66,
+   "y": -0.23,
+   "layer": 0
+  }
+ ],
+ "texts": [
+  {
+   "role": "hook_text",
+   "start": 0.1,
+   "end": 8.2,
+   "text": "how i organize my email inbox\nthe lazy way!",
+   "clip": [
+    0.4,
+    0.0,
+    0.56
+   ]
+  },
+  {
+   "role": "series_title",
+   "start": 0.0,
+   "end": 8.2,
+   "text": "ClaudeMas Day 2"
+  },
+  {
+   "role": "label",
+   "start": 8.4,
+   "end": 10.933,
+   "text": "BEFORE",
+   "clip": [
+    0.332,
+    0.6,
+    -0.13
+   ],
+   "layer": 0
+  },
+  {
+   "role": "label",
+   "start": 8.6,
+   "end": 10.933,
+   "text": "AFTER",
+   "clip": [
+    0.332,
+    0.6,
+    -0.36
+   ],
+   "layer": 1
+  }
+ ],
+ "sfx": [
+  [
+   0.0,
+   "magic"
+  ],
+  [
+   3.8,
+   "click"
+  ],
+  [
+   8.3,
+   "ui_prompt"
+  ],
+  [
+   10.933,
+   "ui_prompt"
+  ],
+  [
+   18.8,
+   "swish"
+  ],
+  [
+   20.167,
+   "woosh"
+  ],
+  [
+   23.8,
+   "swish"
+  ]
+ ],
+ "_note": "Day 2 short cut v2. Hook line chosen by Harneet. Times on the edited timeline (s)."
+}

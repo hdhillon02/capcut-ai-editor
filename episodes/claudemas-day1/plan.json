@@ -1,0 +1,139 @@
+{
+ "style": "claudemas",
+ "project_name": "claudemas day 1",
+ "images": [
+  {
+   "role": "image_top",
+   "start": 7.867,
+   "end": 11.6,
+   "image": "/Users/harneetdhillon/Desktop/claudemas/epi 1 /screenshots epi 1 /final storage - BEFORE.png",
+   "clip": [
+    0.6422008250700919,
+    0.0,
+    -0.16837782340862395
+   ],
+   "layer": 1
+  },
+  {
+   "role": "image",
+   "start": 7.867,
+   "end": 11.533,
+   "image": "/Users/harneetdhillon/Desktop/claudemas/epi 1 /screenshots epi 1 /final storage - AFTER .png",
+   "clip": [
+    0.6285345335202581,
+    0.0,
+    -0.45174537987679675
+   ],
+   "layer": 0
+  },
+  {
+   "role": "image",
+   "start": 12.5,
+   "end": 14.667,
+   "image": "/Users/harneetdhillon/Desktop/claudemas/epi 1 /screenshots epi 1 /prompt.png",
+   "clip": [
+    0.7396944998761534,
+    0.0,
+    -0.29363449691991783
+   ],
+   "layer": 0
+  },
+  {
+   "role": "image",
+   "start": 17.133,
+   "end": 19.167,
+   "image": "/Users/harneetdhillon/Desktop/claudemas/epi 1 /screenshots epi 1 /trash - that will be emptied .png",
+   "clip": [
+    0.49163634295380737,
+    0.0,
+    -0.32032854209445594
+   ],
+   "layer": 0
+  },
+  {
+   "role": "image",
+   "start": 19.167,
+   "end": 23.1,
+   "image": "/Users/harneetdhillon/Desktop/claudemas/epi 1 /screenshots epi 1 /folders claude created that should be deleted, organized by files.png",
+   "clip": [
+    0.5919156466472157,
+    0.0,
+    -0.30595482546201236
+   ],
+   "layer": 0
+  },
+  {
+   "role": "image",
+   "start": 23.9,
+   "end": 25.433,
+   "image": "/Users/harneetdhillon/Desktop/claudemas/epi 1 /screenshots epi 1 /example of what's in class-files folder to delete.png",
+   "clip": [
+    0.5066711518119611,
+    0.0,
+    -0.34086242299794667
+   ],
+   "layer": 0
+  }
+ ],
+ "texts": [
+  {
+   "role": "hook_text",
+   "start": 0.1,
+   "end": 7.8667,
+   "text": "how i clear storage quickly!"
+  },
+  {
+   "role": "series_title",
+   "start": 0.0,
+   "end": 7.8667,
+   "text": "ClaudeMas Day 1"
+  },
+  {
+   "role": "label",
+   "start": 8.0667,
+   "end": 11.5333,
+   "text": "BEFORE",
+   "clip": [
+    0.332,
+    0.471,
+    -0.055
+   ],
+   "layer": 0
+  },
+  {
+   "role": "label",
+   "start": 8.3,
+   "end": 11.5333,
+   "text": "AFTER",
+   "clip": [
+    0.332,
+    0.434,
+    -0.388
+   ],
+   "layer": 1
+  }
+ ],
+ "sfx": [
+  [
+   0.0,
+   "magic"
+  ],
+  [
+   4.133333,
+   "click"
+  ],
+  [
+   8.4,
+   "ui_prompt"
+  ],
+  [
+   12.5,
+   "swish"
+  ],
+  [
+   19.266666,
+   "woosh"
+  ]
+ ],
+ "_note": "Reference: Harneet's own Day 1 edit, extracted from CapCut. Times are on the edited timeline (s)."
+}
